@@ -3,6 +3,6 @@ jsonschema==4.26.0
 paddlepaddle==3.3.1
 opencv-python-headless==4.13.0.92
 numpy==2.5.4
-pillow==12.1.1
+pillow==13.0.0
 pyclipper==1.4.0
 PyYAML==6.0.3
