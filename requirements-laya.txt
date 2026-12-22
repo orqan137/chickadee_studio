@@ -1,5 +1,5 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.14.1+cpu
 laya==0.4.13
-transformers==5.20.2
+transformers==5.25.0
 safetensors==0.8.0
